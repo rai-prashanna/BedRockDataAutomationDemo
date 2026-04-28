@@ -1,0 +1,21 @@
+{
+  "job_id": "a377753a-c4d5-47d6-8427-ca011ad420b6",
+  "job_status": "PROCESSED",
+  "semantic_modality": "DOCUMENT",
+  "output_metadata": [
+    {
+      "asset_id": 0,
+      "asset_input_path": {
+        "s3_bucket": "invoice-automation-incoming-prai2026",
+        "s3_key": "bda/input/invoice_0010.pdf"
+      },
+      "segment_metadata": [
+        {
+          "standard_output_path": "s3://invoice-automation-incoming-prai2026/bda/output/a377753a-c4d5-47d6-8427-ca011ad420b6/0/standard_output/0/result.json",
+          "custom_output_path": "s3://invoice-automation-incoming-prai2026/bda/output/a377753a-c4d5-47d6-8427-ca011ad420b6/0/custom_output/0/result.json",
+          "custom_output_status": "MATCH"
+        }
+      ]
+    }
+  ]
+}
